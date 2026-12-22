@@ -10906,7 +10906,7 @@ void main() {
 <style>#langBtn{margin-inline-start:auto;padding:3px 9px;border:1px solid currentColor;border-radius:7px;cursor:pointer}</style>
 <script>(()=>{const lang=new URLSearchParams(location.search).get('lang')||'ar';
 const b=document.getElementById('langBtn');b.textContent=lang==='ar'?'English':'العربية';b.onclick=()=>{const u=new URL(location.href);u.searchParams.set('lang',lang==='ar'?'en':'ar');location.href=u};
-if(window.top!==window)b.hidden=true;
+if(window.top!==window){b.hidden=true;document.querySelectorAll('.credit').forEach(e=>e.hidden=true);}
 if(lang!=='ar')return;
 const hint=document.querySelector('.hint');if(hint)hint.innerHTML='اضغط على الأرض ليذهب الحيوان إليها · اسحب للتدوير · مفاتيح الأسهم أو WASD للتحريك<span class="climbHint" hidden></span><span id="climbWord" hidden></span>';
 const D={};`Brown bear=الدب البني|Wild boar=الخنزير البري|Domestic cat=القط المنزلي|Cheetah=الفهد الصياد|Chicken=الدجاج|Cattle=البقر|Crow=الغراب|White-tailed deer=الأيل أبيض الذيل|Dog=الكلب|Eagle=العقاب|Fish=السمكة|Red fox=الثعلب الأحمر|True frog=الضفدع|Goat=الماعز|Horse=الحصان|Lion=الأسد|Pig=الخنزير|European rabbit=الأرنب الأوروبي|Brown rat=الجرذ البني|Shark=القرش|Sheep=الخروف|Snake=الأفعى|Spider=العنكبوت|Grey wolf=الذئب الرمادي
@@ -10933,6 +10933,14 @@ document.documentElement.lang='ar';const st=document.createElement('style');st.t
 })();
 </script>
 <style>#gaitCard{display:none!important}</style>
+<style>
+:root{--ink:rgba(22,25,28,.9);--ink-strong:#16191c;--ink-solid:#0f1113;--paper:#dfe3e6;--dust:#97a1a9;--ochre:#7fb4c2;--ochre-dim:rgba(127,180,194,.16);--line:rgba(223,227,230,.12);color-scheme:dark}
+html,body{background:#111315}#panel,#tabs{background-color:transparent}#panel.glass{background:var(--ink)}
+.seg,#camSeg{background:rgba(0,0,0,.4)}select,input[type=number],input[type=text]{background:#0f1113}
+.seg button,#tabs button{color:#aab3ba}.seg button[aria-pressed="true"]{background:var(--paper);color:var(--ink-solid)}#tabs button[aria-selected="true"]{color:var(--paper)}
+#loader{background:rgba(17,19,21,.96)!important}canvas#gl{filter:brightness(.72) saturate(.92)}
+</style>
+<script>if(window.top!==window)document.head.insertAdjacentHTML('beforeend','<style>.credit{display:none!important}</style>')</script>
 
 </body>
 </html>

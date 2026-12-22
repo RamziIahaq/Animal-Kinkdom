@@ -1,6 +1,6 @@
 (()=>{const lang=new URLSearchParams(location.search).get('lang')||'ar';
 const b=document.getElementById('langBtn');b.textContent=lang==='ar'?'English':'العربية';b.onclick=()=>{const u=new URL(location.href);u.searchParams.set('lang',lang==='ar'?'en':'ar');location.href=u};
-if(window.top!==window)b.hidden=true;
+if(window.top!==window){b.hidden=true;document.querySelectorAll('.credit').forEach(e=>e.hidden=true);}
 if(lang!=='ar')return;
 const hint=document.querySelector('.hint');if(hint)hint.innerHTML='اضغط على الأرض ليذهب الحيوان إليها · اسحب للتدوير · مفاتيح الأسهم أو WASD للتحريك<span class="climbHint" hidden></span><span id="climbWord" hidden></span>';
 const D={};`Brown bear=الدب البني|Wild boar=الخنزير البري|Domestic cat=القط المنزلي|Cheetah=الفهد الصياد|Chicken=الدجاج|Cattle=البقر|Crow=الغراب|White-tailed deer=الأيل أبيض الذيل|Dog=الكلب|Eagle=العقاب|Fish=السمكة|Red fox=الثعلب الأحمر|True frog=الضفدع|Goat=الماعز|Horse=الحصان|Lion=الأسد|Pig=الخنزير|European rabbit=الأرنب الأوروبي|Brown rat=الجرذ البني|Shark=القرش|Sheep=الخروف|Snake=الأفعى|Spider=العنكبوت|Grey wolf=الذئب الرمادي
